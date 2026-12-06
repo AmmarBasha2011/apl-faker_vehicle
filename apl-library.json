@@ -1,0 +1,20 @@
+{
+  "name": "faker_vehicle",
+  "package": "faker-vehicle",
+  "version": "1.0.0",
+  "title": "مكتبة faker_vehicle — مكتبة faker_vehicle للغة APL للغة APL",
+  "description": "مكتبة faker_vehicle للغة APL. كلمات عربية للغة APL تلف حزمة faker_vehicle.",
+  "entry": "faker_vehicle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "faker-vehicle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "faker_vehicle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-faker_vehicle"
+}
