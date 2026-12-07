@@ -2,7 +2,7 @@
   "name": "faker_vehicle",
   "package": "faker-vehicle",
   "version": "1.0.0",
-  "title": "مكتبة faker_vehicle — مكتبة faker_vehicle للغة APL للغة APL",
+  "title": "مكتبة faker_vehicle للغة APL",
   "description": "مكتبة faker_vehicle للغة APL. كلمات عربية للغة APL تلف حزمة faker_vehicle.",
   "entry": "faker_vehicle_funcs.py",
   "license": "PSF-2.0",
